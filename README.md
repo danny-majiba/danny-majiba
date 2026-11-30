@@ -14,7 +14,7 @@
 
 ## 👋 About Me
 
-Hello! I'm **Danny Majiba**, a Congolese IT professional with a Bachelor's degree (Bac+3) in Networks and Maintenance Technology from ISS Kin.
+Hello! I'm **Danny Majiba**, a Congolese IT professional with a Bachelor's degree in Networks and Maintenance Technology from ISS Kin.
 
 I'm passionate about IT infrastructure, system administration, networking and cybersecurity.
 
