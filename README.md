@@ -126,8 +126,8 @@ Research and investigation using publicly available information.
 ## 🤝 Let's Connect
 
 - 💼 LinkedIn: YOUR_LINKEDIN_URL
-- 🐙 GitHub: https://github.com/YOUR_USERNAME
-- 📧 Email: YOUR_EMAIL
+- 🐙 GitHub: https://github.com/danny-majiba
+- 📧 Email: majibadanny@gmail.com
 
 ---
 
