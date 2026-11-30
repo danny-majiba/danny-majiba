@@ -125,7 +125,7 @@ Research and investigation using publicly available information.
 
 ## 🤝 Let's Connect
 
-- 💼 LinkedIn: YOUR_LINKEDIN_URL
+- 💼 LinkedIn: www.linkedin.com/in/danny-majiba
 - 🐙 GitHub: https://github.com/danny-majiba
 - 📧 Email: majibadanny@gmail.com
 
