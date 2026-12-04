@@ -1,4 +1,4 @@
-# 👨‍💻 Danny Majiba | IT Support & Cybersecurity
+# 👨‍💻 Danny Majiba | IT & Cybersecurity
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00FF00&center=true&vCenter=true&width=650&lines=IT+Support+Technician;Cybersecurity+Enthusiast;Network+%26+WiFi+Security;Offensive+Security+Learner;Linux+System+Administration" />
