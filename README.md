@@ -1,12 +1,12 @@
 # 👨‍💻 Danny Majiba | IT & Cybersecurity
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00FF00&center=true&vCenter=true&width=650&lines=IT++Technician;Cybersecurity+Enthusiast;Network+%26+WiFi+Security;Offensive+Security+Learner;Linux+System+Administration" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00FF00&center=true&vCenter=true&width=650&lines=IT+Technician;Cybersecurity+Enthusiast;Network+%26+WiFi+Security;Offensive+Security+Learner;Linux+System+Administration" />
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Focus-Cybersecurity-red?style=for-the-badge&logo=kalilinux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Field-IT%20Support-blue?style=for-the-badge&logo=windows&logoColor=white" />
+  <img src="https://img.shields.io/badge/Field-IT%20-blue?style=for-the-badge&logo=windows&logoColor=white" />
   <img src="https://img.shields.io/badge/Platform-Linux-black?style=for-the-badge&logo=linux&logoColor=white" />
 </p>
 
