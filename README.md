@@ -69,7 +69,7 @@ I believe in continuous learning, practical experimentation and knowledge sharin
 
 ## 🚀 Featured Projects
 ### 📡 [Pentest-wifi](https://github.com/Danny-majiba/Pentest-wifi)
-### [securite-du-reseau-wifi](https://github.com/danny-majiba/Securite-du-reseau)
+### [securite-de-reseau-wifi](https://github.com/danny-majiba/Securite-du-reseau)
 ### 1. Wi-Fi Security: WPA2 & WPA3
 Research and practical analysis of Wi-Fi security mechanisms, vulnerabilities and protection techniques.
 
